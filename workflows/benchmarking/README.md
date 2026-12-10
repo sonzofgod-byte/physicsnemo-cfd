@@ -281,6 +281,13 @@ The **`notebooks/`** directory (`surface_benchmarking.ipynb`,
 remains the recommendation for **logged, repeatable** benchmark runs aligned
 with CI and matrix configs.
 
+**Google Colab:**
+[`colab_surface_benchmarking.ipynb`](notebooks/colab_surface_benchmarking.ipynb)
+is a self-contained version of the surface workflow for a single Colab GPU (free
+T4 tier). It installs the package, downloads one DrivAerML case and the
+pretrained GeoTransolver checkpoint, runs inference, computes the metrics and
+plots, and then runs the same case through `main.py`.
+
 ---
 
 ## Exit codes (automation)
